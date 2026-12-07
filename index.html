@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Swastik Tripathi · Builder</title>
-<meta name="description" content="Swastik Tripathi, an independent builder in Bengaluru. Websites, online shops, course portals, business tools and WhatsApp assistants that bring you more customers.">
+<title>Swastik Tripathi · Growth Partner, Bengaluru</title>
+<meta name="description" content="Swastik Tripathi helps Bengaluru businesses get more customers: growth audits and 90-day plans, booking and admissions campaigns, WhatsApp funnels, local search, reviews, and the websites and tools behind them.">
 <meta name="theme-color" content="#133621">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -687,6 +687,36 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
 @media (min-width:861px){.steps li::after{content:"";position:absolute;left:54px;right:-12px;top:22px;height:2px;background:rgba(244,217,108,.35)}.steps li:last-child::after{display:none}}
 .steps b{font-size:clamp(1.6rem,1rem + 1.6vw,2.4rem)!important;margin-bottom:8px!important}
 .steps p{max-width:24ch}
+
+/* ---------- T447: growth-partner hero kicker and growth section ---------- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero .kick{position:absolute;left:calc(2.1vw + 2px);bottom:calc(54% + min(13.4vw,29svh)*.82 + 14px);z-index:3;font-size:var(--step-lead);font-weight:500;letter-spacing:-.02em;color:var(--ink);margin:0}
+.growth{padding:clamp(120px,16vh,200px) var(--m) 0}
+.gr-head{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;align-items:end;padding-bottom:clamp(40px,7vh,80px)}
+.gr-head h2{font-size:var(--step-head);max-width:12ch}
+.gr-head .intro{font-size:var(--step-lead);line-height:1.25;max-width:40ch}
+.gr-list{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--mid)}
+.gr-list li{padding:28px 24px 40px;border-bottom:1px solid var(--mid);display:grid;align-content:start;gap:12px}
+.gr-list li:nth-child(1){grid-column:span 2;background:var(--accent);color:var(--accent-ink);padding:28px 28px 40px}
+.gr-list li:nth-child(1) h3{font-size:calc(var(--step-head)*.72);line-height:1;max-width:16ch}
+.gr-list li:nth-child(1) p{font-size:var(--step-lead);line-height:1.25;max-width:32ch}
+.gr-list .n{font-size:var(--step-small);font-variant-numeric:tabular-nums;color:inherit;opacity:.7}
+.gr-list h3{font-size:var(--step-lead);font-weight:500;letter-spacing:-.03em;line-height:1.1}
+.gr-list p{max-width:34ch}
+.gr-list li:not(:nth-child(1)) p{color:var(--muted)}
+.gr-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-top:32px}
+.gr-foot p{font-size:var(--step-lead);line-height:1.25;max-width:40ch}
+@media (max-width:860px){
+  .gr-head{grid-template-columns:1fr}
+  .gr-list{grid-template-columns:1fr 1fr}
+  .gr-list li:nth-child(1){grid-column:1/-1}
+}
+@media (max-width:760px){
+  .hero .kick{left:4vw;bottom:auto;top:calc(33% - 19.5vw*.82 - 2.4em)}
+  .gr-list{grid-template-columns:1fr}
+  .gr-list li{padding:24px 0 32px}
+  .gr-list li:nth-child(1){padding:24px 20px 32px}
+}
 </style>
 </head>
 <body>
@@ -704,43 +734,44 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
       <defs><mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
         <rect width="100%" height="100%" fill="#fff"/>
         <g id="cut-g" fill="#000">
-          <text class="cut-d" y="46%"><tspan x="2.1%">More customers,</tspan><tspan x="2.1%" dy=".9em">built in.</tspan></text>
-          <text class="cut-m" y="33%"><tspan x="4%">More</tspan><tspan x="4%" dy=".9em">customers,</tspan><tspan x="4%" dy=".9em">built in.</tspan></text>
+          <text class="cut-d" y="46%"><tspan x="2.1%">get more</tspan><tspan x="2.1%" dy=".9em">customers.</tspan></text>
+          <text class="cut-m" y="33%"><tspan x="4%">get</tspan><tspan x="4%" dy=".9em">more</tspan><tspan x="4%" dy=".9em">customers.</tspan></text>
         </g>
       </mask></defs>
       <rect id="cut-fill" width="100%" height="100%" mask="url(#cut)"/>
       <g id="cut-line" fill="none" stroke="#f4d96c" stroke-width="1.2" stroke-opacity=".55">
-        <text class="cut-d" y="46%"><tspan x="2.1%">More customers,</tspan><tspan x="2.1%" dy=".9em">built in.</tspan></text>
-        <text class="cut-m" y="33%"><tspan x="4%">More</tspan><tspan x="4%" dy=".9em">customers,</tspan><tspan x="4%" dy=".9em">built in.</tspan></text>
+        <text class="cut-d" y="46%"><tspan x="2.1%">get more</tspan><tspan x="2.1%" dy=".9em">customers.</tspan></text>
+        <text class="cut-m" y="33%"><tspan x="4%">get</tspan><tspan x="4%" dy=".9em">more</tspan><tspan x="4%" dy=".9em">customers.</tspan></text>
       </g>
-      <text id="cut-probe" class="cut-d" y="46%" visibility="hidden"><tspan x="2.1%">More customers,</tspan><tspan x="2.1%" dy=".9em">built in.</tspan></text>
+      <text id="cut-probe" class="cut-d" y="46%" visibility="hidden"><tspan x="2.1%">get more</tspan><tspan x="2.1%" dy=".9em">customers.</tspan></text>
     </svg>
     <div class="hero-dim"></div>
     <div class="hero-scrim" id="scrim"></div>
-    <h1>More customers,<br>built in.</h1>
+    <p class="kick" aria-hidden="true">I help Bengaluru businesses</p>
+    <h1><span class="vh">I help Bengaluru businesses </span>get more<br>customers.</h1>
     <div class="hero-say" id="say1" aria-hidden="true">
       <p class="big"><span class="ln"><span>India runs on</span></span><span class="ln"><span>small businesses.</span></span></p>
       <span class="cap">A café in Thrissur, Kerala</span>
     </div>
     <div class="hero-say" id="say2" aria-hidden="true">
-      <p class="big"><span class="ln"><span>Every business has customers searching.</span></span><span class="ln"><span>Not every business can be found.</span></span></p>
-      <p class="after">That's who I build for: websites, shops and assistants that bring them more customers.</p>
+      <p class="big"><span class="ln"><span>Every business has customers searching.</span></span><span class="ln"><span>Not every business gets found.</span></span></p>
+      <p class="after">That's where I come in: a growth plan, campaigns that bring enquiries, and the systems that turn them into customers.</p>
       <span class="cap">A café in Thrissur, Kerala</span>
     </div>
     <div class="hero-top">
-      <a class="who" href="#top"><b>Swastik Tripathi</b><span>Independent builder · Bengaluru</span></a>
-      <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <a class="who" href="#top"><b>Swastik Tripathi</b><span>Growth partner · Bengaluru</span></a>
+      <nav aria-label="Main"><a href="#growth">Growth</a><a href="#services">Systems</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
       <button class="theme" id="theme" type="button" aria-label="Switch between light and dark"><svg><use href="#i-sun"/></svg>Light / dark</button>
     </div>
     <div class="hero-foot">
-      <p class="lede">I build websites, online shops, course portals and WhatsApp assistants that bring small businesses more enquiries, orders and students. Every project gets my best work: the kind clients come back for. Live in as little as 7 days.</p>
-      <div class="acts"><a class="btn" href="#free-audit">Get a free audit <svg><use href="#i-arrow"/></svg></a><a class="link" href="#work">See the work</a></div>
+      <p class="lede">Growth strategy, campaigns that bring enquiries, and the systems that turn them into customers. Every project gets my best work: the kind clients come back for.</p>
+      <div class="acts"><a class="btn" href="#free-audit">Get a free audit <svg><use href="#i-arrow"/></svg></a><a class="link" href="#growth">See how I help</a></div>
     </div>
   </div>
 </header>
 <section class="beat" aria-labelledby="beat-h">
   <picture class="pic"><source media="(max-width:760px)" type="image/avif" srcset="pics/p-hero-m.avif"><source media="(max-width:760px)" type="image/webp" srcset="pics/p-hero-m.webp"><source type="image/avif" srcset="pics/p-hero.avif"><img class="beat-photo" src="pics/p-hero.webp" alt="" width="2400" height="1600" loading="lazy"></picture>
-  <div><h2 id="beat-h">India runs on small businesses.</h2><p>Every business has customers searching for it. Not every business can be found online. That's who I build for.</p><span class="cap">A café in Thrissur, Kerala</span></div>
+  <div><h2 id="beat-h">India runs on small businesses.</h2><p>Every business has customers searching for it. Not every business gets found. That's where I come in.</p><span class="cap">A café in Thrissur, Kerala</span></div>
 </section>
 
 
@@ -791,7 +822,7 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
         <div class="f-row"><label for="f-contact">Email or phone</label><input id="f-contact" name="contact" type="text" autocomplete="email" inputmode="email" required maxlength="120" placeholder="you@business.com or 98xxx xxxxx"></div>
         <div class="f-hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
         <p class="f-err" id="f-err" role="alert" hidden></p>
-        <div class="fa-btns"><button class="fa-btn main" type="submit" id="f-send">Send</button><a class="fa-btn" href="https://wa.me/919123998339?text=Hi%20Swastik%2C%20I%27d%20like%20a%20free%20audit%20of%20my%20website.">Or WhatsApp me</a></div>
+        <div class="fa-btns"><button class="fa-btn main" type="submit" id="f-send">Send</button><a class="fa-btn" href="https://wa.me/919123998339?text=Hi%20Swastik%2C%20I%27d%20like%20a%20free%20audit%20of%20my%20business.">Or WhatsApp me</a></div>
         <p class="fa-note">I collect only what you type here, and use it only to reply to you.</p>
       </form>
       <div class="f-done" id="f-done" hidden tabindex="-1">
@@ -802,9 +833,26 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
   </div>
 </section>
 
+<section class="growth" id="growth" aria-labelledby="gr-h">
+  <div class="gr-head">
+    <h2 id="gr-h" class="rv">How I grow your business</h2>
+    <p class="intro rv">I start from the number that matters to you: enquiries, bookings, admissions or orders. Then I plan the growth, run it with you, and build only what it needs.</p>
+  </div>
+  <ol class="gr-list">
+    <li class="rv"><span class="n">01</span><h3>Growth audit and 90-day plan</h3><p>Where your customers come from today, where they drop off, and a week-by-week plan that fixes the biggest leaks first.</p></li>
+    <li class="rv"><span class="n">02</span><h3>Admissions and booking campaigns</h3><p>Google and Meta ads with a clear offer, a page that converts, and WhatsApp follow-up, timed to your admissions season or your slow weeks. You pay the ad budget directly; I run the campaign.</p></li>
+    <li class="rv"><span class="n">03</span><h3>WhatsApp funnels</h3><p>Every enquiry gets an instant reply, the right questions and a booked slot, with your team stepping in when a person is needed.</p></li>
+    <li class="rv"><span class="n">04</span><h3>Local search</h3><p>Complete Google listings for every branch, so people nearby find you, see your hours and call.</p></li>
+    <li class="rv"><span class="n">05</span><h3>Reviews and reputation</h3><p>Ask happy customers at the right moment, and answer every review, good or bad, while it still matters.</p></li>
+    <li class="rv"><span class="n">06</span><h3>Lead tracker</h3><p>Every enquiry from calls, forms, WhatsApp and Instagram in one place, with follow-ups that don't slip.</p></li>
+    <li class="rv"><span class="n">07</span><h3>Content that sells</h3><p>Posts, pages and messages that answer what your customers ask before they buy.</p></li>
+  </ol>
+  <div class="gr-foot"><p>Priced for your business after the audit. You agree the price before any work starts.</p><a class="btn" href="#free-audit">Start with a free audit <svg><use href="#i-arrow"/></svg></a></div>
+</section>
+
 <section class="services" id="services" aria-labelledby="svc-h">
-  <h2 id="svc-h" class="rv">What I build for you</h2>
-  <p class="intro rv">Five packages with starting prices. Each one starts from the result you want, not from the technology, and you see the final price before any work begins.</p>
+  <h2 id="svc-h" class="rv">Systems I build</h2>
+  <p class="intro rv">When growth needs a better system, I build it. Five packages with starting prices. Each one starts from the result you want, not from the technology, and you see the final price before any work begins.</p>
   <div class="cur" role="group" aria-label="Show prices in"><span>Prices in</span><button type="button" data-c="inr" aria-pressed="true">₹ INR</button><button type="button" data-c="usd" aria-pressed="false">$ USD</button></div>
   <div class="hpin"><div class="track" id="track">
   <div class="sheet">
@@ -1013,12 +1061,12 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
 
 <section class="how" id="process" aria-labelledby="how-h">
   <div class="how-in">
-    <h2 id="how-h">From audit to launch</h2>
+    <h2 id="how-h">From audit to growth</h2>
     <ol class="steps">
       <li><b>Audit</b><p>Free, one page: what's losing you customers.</p></li>
-      <li><b>Plan</b><p>A 15-minute call, then a written proposal.</p></li>
-      <li><b>Build</b><p>A demo link you can try and change.</p></li>
-      <li><b>Launch</b><p>Live on your accounts, plus two weeks of fixes.</p></li>
+      <li><b>Plan</b><p>A 20-minute call, then a written 90-day plan.</p></li>
+      <li><b>Launch</b><p>Campaigns and systems live on your accounts.</p></li>
+      <li><b>Grow</b><p>We review the numbers together and adjust.</p></li>
     </ol>
   </div>
 </section>
@@ -1035,17 +1083,17 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
 
 <section class="contact" id="contact" aria-labelledby="contact-h">
   <h2 id="contact-h">Tell me your name, your business and what you need. I'll reply within a day with your free audit.</h2>
-  <div class="reach"><a class="big" href="#free-audit">Get your free audit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><p class="reach-sub">Four short questions, and I reply within a day. Prefer to chat? WhatsApp, LinkedIn or email <b class="mail">hello.swastiktripathi@gmail.com</b>.</p><p class="reach-btns"><a class="chip" id="wa-btn" href="https://wa.me/919123998339?text=Hi%20Swastik%2C%20I%27d%20like%20a%20free%20audit%20of%20my%20website.">WhatsApp +91 91239 98339</a><a class="chip" href="https://www.linkedin.com/in/swastik-tripathi">LinkedIn</a><a class="chip" href="mailto:hello.swastiktripathi@gmail.com">Email</a></p></div>
+  <div class="reach"><a class="big" href="#free-audit">Get your free audit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><p class="reach-sub">Four short questions, and I reply within a day. Prefer to chat? WhatsApp, LinkedIn or email <b class="mail">hello.swastiktripathi@gmail.com</b>.</p><p class="reach-btns"><a class="chip" id="wa-btn" href="https://wa.me/919123998339?text=Hi%20Swastik%2C%20I%27d%20like%20a%20free%20audit%20of%20my%20business.">WhatsApp +91 91239 98339</a><a class="chip" href="https://www.linkedin.com/in/swastik-tripathi">LinkedIn</a><a class="chip" href="mailto:hello.swastiktripathi@gmail.com">Email</a></p></div>
   <div class="corners"><span>Bengaluru, India · IST</span><span>hello.swastiktripathi@gmail.com · <a class="link" href="https://www.linkedin.com/in/swastik-tripathi">LinkedIn</a> · <a class="link" href="https://github.com/SwastikTripathi">GitHub</a> · 20 / 40 / 40 payments</span></div>
 </section>
 
 </main>
 
 <footer class="foot">
-  <p><b>Swastik Tripathi</b> · Independent builder · Bengaluru, India</p>
+  <p><b>Swastik Tripathi</b> · Growth partner · Bengaluru, India</p>
   <p class="credits">Photos via <a href="https://www.pexels.com/license/">Pexels</a> (free to use, no attribution required): a café in Thrissur, a coworking space, a dental clinic, a salon, a clothing store and an apartment block in Hyderabad. App screenshots are my own products on sample data.</p>
 </footer>
-<div class="topbar" id="topbar"><a class="who" href="#top"><b>Swastik Tripathi</b></a><nav aria-label="Sections"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a></nav><a class="btn" href="#free-audit">Get a free audit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="topbar" id="topbar"><a class="who" href="#top"><b>Swastik Tripathi</b></a><nav aria-label="Sections"><a href="#growth">Growth</a><a href="#services">Systems</a><a href="#work">Work</a><a href="#process">Process</a></nav><a class="btn" href="#free-audit">Get a free audit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 <a class="fab" id="fab" href="#free-audit">Get a free audit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
 
 <script>
@@ -1119,7 +1167,7 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
       root.classList.add('gs-hero');
       var probe=document.getElementById('cut-probe');
       var origin=function(){
-        try{var r=probe.getExtentOfChar(18); if(r.width>0) return (r.x+r.width/2)+' '+(r.y+r.height*0.5)}catch(e){}
+        try{var r=probe.getExtentOfChar(11); if(r.width>0) return (r.x+r.width/2)+' '+(r.y+r.height*0.5)}catch(e){}
         var fs=Math.min(innerWidth*0.134,innerHeight*0.29); return (innerWidth*0.021+fs*1.37)+' '+(innerHeight*0.46+fs*0.55);
       };
       // film: 109 frames, drawn to a canvas so scrubbing is exact in every browser
@@ -1139,10 +1187,10 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
       addEventListener('resize',size); size();
       var film={f:0};
 
-      gsap.from('.hero-top > *, .hero-foot > *',{y:14,autoAlpha:0,duration:0.9,ease:'expo.out',stagger:0.07,delay:0.25});
+      gsap.from('.hero-top > *, .hero .kick, .hero-foot > *',{y:14,autoAlpha:0,duration:0.9,ease:'expo.out',stagger:0.07,delay:0.25});
       var tl=gsap.timeline({defaults:{ease:'none'},
         scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=280%',pin:true,scrub:0.6,anticipatePin:1,invalidateOnRefresh:true}});
-      tl.to('.hero-top, .hero-foot',{autoAlpha:0,y:-18,duration:0.05},0)
+      tl.to('.hero-top, .hero-foot, .hero .kick',{autoAlpha:0,y:-18,duration:0.05},0)
         .to('#cut-line',{opacity:0,duration:0.06},0)
         .to('#cut-g',{scale:64,svgOrigin:origin,ease:'power3.in',duration:0.36},0)
         .to('#hero-zoom',{scale:1,ease:'power2.inOut',duration:0.26},0.14)
