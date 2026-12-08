@@ -489,19 +489,6 @@ footer figure figcaption{position:absolute;left:12px;bottom:12px;background:rgba
   .menu .blocks{grid-template-columns:1fr}
 }
 
-/* ---------- trust marquee ---------- */
-.trust{background:var(--deep);padding:22px 0;overflow:hidden}
-.mq{display:flex;width:max-content;animation:mq 60s linear infinite}
-.mq-row{display:flex;align-items:baseline;gap:clamp(28px,3.4vw,56px);padding-right:clamp(28px,3.4vw,56px);white-space:nowrap}
-.mq .nm{font-size:var(--step-lead);letter-spacing:-.02em}
-.mq .nm small{font-size:var(--step-small);color:var(--muted);letter-spacing:0;margin-left:.3em}
-.mq .lab{font-size:var(--step-small);color:var(--muted)}
-.mq-rep{display:contents}
-@keyframes mq{to{transform:translateX(-50%)}}
-.mq{animation-duration:90s}
-@media (hover:hover) and (pointer:fine){.trust:hover .mq{animation-play-state:paused}}
-@media (prefers-reduced-motion:reduce){.mq{animation:none;width:auto}.mq-row[aria-hidden]{display:none}.mq-row{flex-wrap:wrap;white-space:normal;padding:0 var(--m);row-gap:10px}.mq-rep{display:none}}
-
 /* ---------- how it works: one band ---------- */
 .how{position:relative;overflow:hidden;color:#f4d96c;background:#0c2416;padding:clamp(96px,14vh,168px) var(--m)}
 .how > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.2) saturate(.8)}
@@ -774,10 +761,6 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
   <div><h2 id="beat-h">India runs on small businesses.</h2><p>Every business has customers searching for it. Not every business gets found. That's where I come in.</p><span class="cap">A café in Thrissur, Kerala</span></div>
 </section>
 
-
-<section class="trust" aria-label="Who I have worked with and open-source projects I have contributed to">
-  <div class="mq"><div class="mq-row"><span class="nm">Turing</span><span class="nm">Google</span><span class="nm">Django</span><span class="nm">three.js</span><span class="nm">Astro</span><span class="nm">Raycast</span><span class="nm">Mermaid</span><span class="nm">Leaflet</span><span class="mq-rep" aria-hidden="true"><span class="nm">Turing</span><span class="nm">Google</span><span class="nm">Django</span><span class="nm">three.js</span><span class="nm">Astro</span><span class="nm">Raycast</span><span class="nm">Mermaid</span><span class="nm">Leaflet</span><span class="nm">Turing</span><span class="nm">Google</span><span class="nm">Django</span><span class="nm">three.js</span><span class="nm">Astro</span><span class="nm">Raycast</span><span class="nm">Mermaid</span><span class="nm">Leaflet</span></span></div><div class="mq-row" aria-hidden="true"><span class="nm">Turing</span><span class="nm">Google</span><span class="nm">Django</span><span class="nm">three.js</span><span class="nm">Astro</span><span class="nm">Raycast</span><span class="nm">Mermaid</span><span class="nm">Leaflet</span><span class="nm">Turing</span><span class="nm">Google</span><span class="nm">Django</span><span class="nm">three.js</span><span class="nm">Astro</span><span class="nm">Raycast</span><span class="nm">Mermaid</span><span class="nm">Leaflet</span><span class="nm">Turing</span><span class="nm">Google</span><span class="nm">Django</span><span class="nm">three.js</span><span class="nm">Astro</span><span class="nm">Raycast</span><span class="nm">Mermaid</span><span class="nm">Leaflet</span></div></div>
-</section>
 
 <main>
 
