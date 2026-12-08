@@ -675,6 +675,9 @@ button.fa-btn[disabled]{opacity:.6;cursor:progress}
 .steps b{font-size:clamp(1.6rem,1rem + 1.6vw,2.4rem)!important;margin-bottom:8px!important}
 .steps p{max-width:24ch}
 
+/* T469: the base img{max-width:100%} capped the hero photo's 108% width, leaving a strip on the right */
+.hero-photo{max-width:none}
+
 /* ---------- T447: growth-partner hero kicker and growth section ---------- */
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero .kick{position:absolute;left:calc(2.1vw + 2px);bottom:calc(54% + min(13.4vw,29svh)*.82 + 14px);z-index:3;font-size:var(--step-lead);font-weight:500;letter-spacing:-.02em;color:var(--ink);margin:0}
